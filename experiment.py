@@ -40,7 +40,8 @@ def run():
     fig, ax = plt.subplots(figsize=(7, 6))
     ax.scatter(table.mean_abs_shapley, table.permutation, color="#1f5fa8")
     for _, r in table.head(5).iterrows():
-        ax.annotate(r.feature, (r.mean_abs_shapley, r.permutation), fontsize=8)
+        if r.mean_abs_shapley > 0.01:  # the unused features all sit on the origin
+            ax.annotate(r.feature, (r.mean_abs_shapley, r.permutation), fontsize=8, ha="right")
     ax.set_xlabel("mean |Shapley|")
     ax.set_ylabel("permutation importance (Brier)")
     return table, fig
