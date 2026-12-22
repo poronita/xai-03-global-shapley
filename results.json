@@ -1,0 +1,67 @@
+[
+  {
+    "feature": "proline",
+    "mean_abs_shapley": 0.4355,
+    "permutation": 0.31
+  },
+  {
+    "feature": "flavanoids",
+    "mean_abs_shapley": 0.0817,
+    "permutation": 0.0622
+  },
+  {
+    "feature": "ash",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "malic_acid",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "alcohol",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "magnesium",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "alcalinity_of_ash",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "nonflavanoid_phenols",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "total_phenols",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "proanthocyanins",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "color_intensity",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "hue",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  },
+  {
+    "feature": "od280/od315_of_diluted_wines",
+    "mean_abs_shapley": 0.0,
+    "permutation": 0.0
+  }
+]
